@@ -3,7 +3,7 @@
   "displayName": "StackRunner",
   "description": "Visual multi-folder project runner for VS Code & Antigravity. Browse subfolders, auto-detect stacks (Laravel, React, Vite, Django, FastAPI, Node, Go, Rust) and run install, dev, build, test & start commands from stack-runner.json.",
   "version": "1.3.1",
-  "publisher": "chris-orwen",
+  "publisher": "ChristopherRivera",
   "icon": "logo.png",
   "author": {
     "name": "Christopher Rivera",
