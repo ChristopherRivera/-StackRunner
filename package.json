@@ -1,0 +1,139 @@
+{
+  "name": "stack-runner",
+  "displayName": "StackRunner",
+  "description": "Visual multi-folder project runner for VS Code & Antigravity. Browse subfolders, auto-detect stacks (Laravel, React, Vite, Django, FastAPI, Node, Go, Rust) and run install, dev, build, test & start commands from stack-runner.json.",
+  "version": "1.3.1",
+  "publisher": "chris-orwen",
+  "icon": "logo.png",
+  "author": {
+    "name": "Christopher Rivera",
+    "url": "https://github.com/ChristopherRivera"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ChristopherRivera/-StackRunner#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChristopherRivera/-StackRunner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ChristopherRivera/-StackRunner/issues"
+  },
+  "qna": "https://github.com/ChristopherRivera/-StackRunner/issues",
+  "keywords": [
+    "stack-runner",
+    "multi-runner",
+    "monorepo",
+    "laravel",
+    "react",
+    "django",
+    "terminal",
+    "scripts",
+    "dev",
+    "runner"
+  ],
+  "galleryBanner": {
+    "color": "#0f172a",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Debuggers"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "multi-runner-sidebar",
+          "title": "StackRunner",
+          "icon": "icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "multi-runner-sidebar": [
+        {
+          "id": "multiRunnerView",
+          "name": "StackRunner",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "multiRunner.openDashboard",
+        "title": "Abrir Panel Completo",
+        "category": "StackRunner",
+        "icon": "$(window)"
+      },
+      {
+        "command": "multiRunner.runAllDev",
+        "title": "Run All (Dev)",
+        "category": "StackRunner",
+        "icon": "$(play-circle)"
+      },
+      {
+        "command": "multiRunner.runAllBuild",
+        "title": "Run All (Build)",
+        "category": "StackRunner",
+        "icon": "$(tools)"
+      },
+      {
+        "command": "multiRunner.runAllTest",
+        "title": "Run All (Test)",
+        "category": "StackRunner",
+        "icon": "$(beaker)"
+      },
+      {
+        "command": "multiRunner.runAllStart",
+        "title": "Run All (Start)",
+        "category": "StackRunner",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "multiRunner.runAllInstall",
+        "title": "Run All (Install)",
+        "category": "StackRunner",
+        "icon": "$(package)"
+      },
+      {
+        "command": "multiRunner.stopAll",
+        "title": "Stop All Services",
+        "category": "StackRunner",
+        "icon": "$(debug-stop)"
+      },
+      {
+        "command": "multiRunner.addProjectFolder",
+        "title": "Agregar Proyecto (Carpeta)",
+        "category": "StackRunner",
+        "icon": "$(folder-opened)"
+      },
+      {
+        "command": "multiRunner.refresh",
+        "title": "Recargar",
+        "category": "StackRunner",
+        "icon": "$(refresh)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "multiRunner.openDashboard",
+          "when": "view == multiRunnerView",
+          "group": "navigation@1"
+        },
+        {
+          "command": "multiRunner.refresh",
+          "when": "view == multiRunnerView",
+          "group": "navigation@2"
+        }
+      ]
+    }
+  }
+}
